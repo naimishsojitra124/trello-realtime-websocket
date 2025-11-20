@@ -1,0 +1,66 @@
+# -------- Node --------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+
+# -------- Environment Files --------
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# Ignore env files inside subfolders (backend/frontend)
+backend/.env
+frontend/.env
+
+# -------- Build Output --------
+dist/
+build/
+.cache/
+.next/
+out/
+temp/
+
+# Backend build output (if using tsc)
+backend/dist/
+backend/build/
+
+# Frontend build output (Vite, React)
+frontend/dist/
+frontend/build/
+
+# -------- Logs --------
+logs/
+*.log
+*.log.*
+debug.log
+
+# -------- System Files --------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# -------- Editor Files --------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# -------- Temporary Files --------
+*.tmp
+*.temp
+*.cache
+*.lock
+*.pid
+
+# -------- Postman Files (optional) --------
+*.postman_collection
+
+# -------- Misc --------
+*.zip
+*.tar.gz
+*.tgz
